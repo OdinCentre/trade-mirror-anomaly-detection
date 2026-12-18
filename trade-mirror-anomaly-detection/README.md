@@ -2,7 +2,7 @@
 
 Bachelor dissertation (B.Sc. Computer Science, GISMA University of Applied Sciences, 2026) by Abd Alrazak Altushani.
 
-When a country exports goods, both the exporter and the importer report the value of the same trade flow to the UN. Large, unexplained differences between these "mirror" reports can indicate trade misinvoicing, a core technique of trade-based money laundering. This project formulates mirror-trade screening as a **supervised machine-learning problem**: models learn to predict what the importing country should report, and flows whose reported value is far from the prediction are flagged as suspicious. Detection is evaluated by planting synthetic misinvoicing of known size into an unseen test year.
+In international trade there are two reporting entities for each export transaction, the exporting and the importing countries which submit their data to the UN. Significant discrepancies in the so called “mirror” trade data may be a sign of trade based money laundering. The approach taken here is to treat the detection of such cases as a **supervised machine learning problem** where one tries to estimate the expected import value and identify outliers. The performance of the method is tested on artificially introduced misinvoicing of a certain magnitude in a test year.
 
 ## Data
 - **Source:** [UN Comtrade](https://comtradeplus.un.org) (United Nations Statistics Division), retrieved via the official `comtradeapicall` package
