@@ -1,0 +1,16 @@
+product,exporter_name,importer_name,export_value,import_value,log_gap,residual,hub_involved,import_vs_model_x
+Gold,Thailand,Australia,2631.334,37295707.731,9.501,8.752,0,6324.88
+Gold,Switzerland,South Africa,34773573.151,112.573,-12.699,-8.327,1,0.0
+Gold,Turkiye,Spain,401076.0,936.692,-6.118,-6.485,0,0.0
+Electronics,Saudi Arabia,Brazil,167375.996,62.0,-7.959,-5.96,0,0.0
+Electronics,Saudi Arabia,Viet Nam,60267.732,11747472.91,5.214,5.504,0,245.71
+Electronics,Saudi Arabia,Indonesia,129831.197,8194189.0,4.087,5.159,0,174.01
+Gold,China,Malaysia,2086828.0,37612.4,-4.074,-5.153,0,0.01
+Gold,South Korea,Malaysia,1554019.0,68246.15,-3.184,-4.904,0,0.01
+Gold,Canada,Turkiye,248256.059,144063344.0,6.305,4.016,0,55.48
+Gold,Singapore,Australia,56017754.727,2034991.656,-3.373,-3.694,1,0.02
+Electronics,Hong Kong,UAE,8839898563.741,6857669.235,-7.22,-3.51,1,0.03
+Gold,Viet Nam,Singapore,745.3,598.65,-0.277,-3.429,1,0.03
+Gold,Japan,Australia,1547.258,757.97,-0.772,-3.422,0,0.03
+Gold,Malaysia,United Kingdom,311.58,30544.203,4.527,-3.292,0,0.04
+Gold,France,Spain,983849072.285,4699740.231,-5.402,-3.234,0,0.04

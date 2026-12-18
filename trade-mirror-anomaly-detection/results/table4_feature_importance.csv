@@ -1,0 +1,11 @@
+,R² drop when shuffled
+log_export_value,1.206
+log_import_kg,0.609
+import_kg_missing,0.316
+exporter_name,0.048
+importer_name,0.026
+product,0.011
+log_export_kg,0.006
+hub_involved,0.004
+export_kg_missing,0.001
+year,0.0

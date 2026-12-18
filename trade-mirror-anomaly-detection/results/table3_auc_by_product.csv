@@ -1,0 +1,5 @@
+Product,factor,Gradient boosting,Linear regression (Ridge),Mirror-gap rule (baseline),Random forest
+Electronics,1.5,0.688,0.57,0.598,0.687
+Electronics,2.0,0.833,0.682,0.69,0.828
+Gold,1.5,0.598,0.536,0.561,0.584
+Gold,2.0,0.684,0.565,0.618,0.68

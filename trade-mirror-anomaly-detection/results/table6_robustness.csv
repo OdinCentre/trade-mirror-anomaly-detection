@@ -1,0 +1,21 @@
+Scenario,Model,R²,AUC (2× manipulation)
+"Main setup (CIF/FOB 6%, 10% planted, temporal split)",Linear regression (Ridge),0.868,0.617
+"Main setup (CIF/FOB 6%, 10% planted, temporal split)",Random forest,0.927,0.765
+"Main setup (CIF/FOB 6%, 10% planted, temporal split)",Gradient boosting,0.937,0.77
+"Main setup (CIF/FOB 6%, 10% planted, temporal split)",Mirror-gap rule (baseline),0.717,0.657
+CIF/FOB factor 4%,Linear regression (Ridge),0.868,0.617
+CIF/FOB factor 4%,Random forest,0.927,0.765
+CIF/FOB factor 4%,Gradient boosting,0.937,0.77
+CIF/FOB factor 4%,Mirror-gap rule (baseline),0.717,0.656
+CIF/FOB factor 8%,Linear regression (Ridge),0.868,0.617
+CIF/FOB factor 8%,Random forest,0.927,0.764
+CIF/FOB factor 8%,Gradient boosting,0.937,0.77
+CIF/FOB factor 8%,Mirror-gap rule (baseline),0.717,0.657
+5% of flows planted,Linear regression (Ridge),0.868,0.628
+5% of flows planted,Random forest,0.927,0.774
+5% of flows planted,Gradient boosting,0.937,0.783
+5% of flows planted,Mirror-gap rule (baseline),0.717,0.655
+20% of flows planted,Linear regression (Ridge),0.868,0.623
+20% of flows planted,Random forest,0.927,0.77
+20% of flows planted,Gradient boosting,0.937,0.771
+20% of flows planted,Mirror-gap rule (baseline),0.717,0.662

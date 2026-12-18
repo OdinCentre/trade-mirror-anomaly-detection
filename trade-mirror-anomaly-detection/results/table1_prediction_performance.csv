@@ -1,0 +1,5 @@
+Model,MAE (log),RMSE (log),R²,Median error (%)
+Linear regression (Ridge),0.793,1.293,0.868,63.761
+Random forest,0.494,0.96,0.928,30.369
+Gradient boosting,0.471,0.892,0.937,29.361
+Mirror-gap rule (baseline),0.976,1.896,0.717,48.496
