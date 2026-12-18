@@ -2,7 +2,7 @@
 
 Bachelor dissertation (B.Sc. Computer Science, GISMA University of Applied Sciences, 2026) by Abd Alrazak Altushani.
 
-In international trade there are two reporting entities for each export transaction, the exporting and the importing countries which submit their data to the UN. Significant discrepancies in the so called “mirror” trade data may be a sign of trade based money laundering. The approach taken here is to treat the detection of such cases as a **supervised machine learning problem** where one tries to estimate the expected import value and identify outliers. The performance of the method is tested on artificially introduced misinvoicing of a certain magnitude in a test year.
+In international trade there are two reporting entities for each export transaction, the exporting and the importing countries which submit their data to the UN. Significant discrepancies in the so called “mirror” trade data may be a siggn of trade based money laundering. The approach taken here is to treat the detection of such cases as a **supervised machine learning problem** where one tries to estimate the expected import value and identify outliers. The performance of the method is tested on artificially introduced misinvoicing of a certain magnitude in a test year.
 
 ## Data
 - **Source:** [UN Comtrade](https://comtradeplus.un.org) (United Nations Statistics Division), retrieved via the official `comtradeapicall` package
@@ -10,10 +10,10 @@ In international trade there are two reporting entities for each export transact
 - **Result:** 5,095 cleaned mirror pairs (`data/mirror_pairs.csv`)
 
 ## Method
-1. Download and clean Comtrade data; keep headline totals, remove aggregates, zeros and duplicates
-2. Build mirror pairs (exporter report + importer report of the same flow), adjust imports for CIF/FOB (÷ 1.06), flag transit hubs
+1. Download and clean Comtrade data; keep headline t,otals, remove aggregates, zeros and duplicates
+2. Build mirror pairs(exporter report + importer report of the same flow), adjust imports for CIF/FOB (÷ 1.06), flag transithubs
 3. Train Ridge regression, random forest and gradient boosting on **2019–2022**, test on **2023** (temporal split, no random split)
-4. Plant misinvoicing (±25%, ±50%, 2×, 3×) in 10% of 2023 flows, rank flows by prediction error, repeat 30×
+4. Plant  misinvoicing(±25%, ±50%, 2×, 3×) in 10% of 2023 flows, rank flows by prediction error, repeat 30×
 5. Evaluate with R², MAE, RMSE, AUC, PR-AUC, precision, recall and F1; run robustness checks
 
 ## Key results (2023 test set)
@@ -55,6 +55,3 @@ python src/analysis.py data/mirror_pairs.csv results
 python src/robustness.py data/mirror_pairs.csv results
 ```
 All random processes use fixed seeds, so the results are reproducible.
-
-## Data attribution
-Trade data © United Nations, UN Comtrade Database, United Nations Statistics Division. The dataset in this repository is a processed extract used for academic research.
